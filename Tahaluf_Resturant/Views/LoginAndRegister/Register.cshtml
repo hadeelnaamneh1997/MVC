@@ -1,0 +1,73 @@
+﻿@model Customer
+@{
+    ViewData["Title"] = "Register";
+    Layout = null;
+}
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Sign Up Form by Colorlib</title>
+
+    <!-- Font Icon -->
+    <link rel="stylesheet" href="~/LoginAndRegisterAssets/fonts/material-icon/css/material-design-iconic-font.min.css">
+
+    <!-- Main css -->
+    <link rel="stylesheet" href="~/LoginAndRegisterAssets/css/style.css">
+</head>
+<div class="main">
+
+    <!-- Sign up form -->
+    <section class="signup">
+        <div class="container">
+            <div class="signup-content">
+                <div class="signup-form">
+                    <h2 class="form-title">Sign up</h2>
+                    <form asp-action="Register"  class="register-form" id="register-form" enctype="multipart/form-data">
+                      
+                        <div class="form-group">
+                            <label asp-for="Fname"><i class="zmdi zmdi-account material-icons-name"></i></label>
+                            <input asp-for="Fname"  placeholder="First Name" />
+                        </div>
+
+                        <div class="form-group">
+                            <label asp-for="Lname"><i class="zmdi zmdi-account material-icons-name"></i></label>
+                            <input asp-for="Lname" placeholder="Last Name" />
+                        </div>
+
+
+                        <div class="form-group">
+                            <label asp-for="ImageFile"><i class="zmdi zmdi-collection-folder-image material-icons-image"></i></label>
+                            <input asp-for="ImageFile"  />
+                        </div>
+
+
+                        <div class="form-group">
+                            <label for="userName"><i class="zmdi zmdi-email"></i></label>
+                            <input type="text" name="userName" id="userName" placeholder="User Name" />
+                        </div>
+
+                        <div class="form-group">
+                            <label for="password"><i class="zmdi zmdi-lock"></i></label>
+                            <input type="password" name="password" id="password" placeholder="Password" />
+                        </div>
+                    
+                     
+                        <div class="form-group form-button">
+                            <input type="submit" name="signup" id="signup" class="form-submit" value="Register" />
+                        </div>
+                    </form>
+                </div>
+                <div class="signup-image">
+                    <figure><img src="~/LoginAndRegisterAssets/images/Adobe Express - file (5).png" alt="sing up image"></figure>
+                    <a asp-controller="LoginAndRegister" asp-action="Login" class="signup-image-link">I am already member</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</div>
+
+<!-- JS -->
+<script src="~/LoginAndRegisterAssets/vendor/jquery/jquery.min.js"></script>
+<script src="~/LoginAndRegisterAssets/js/main.js"></script>
